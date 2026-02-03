@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+
+/* Background */
+.login-wrapper {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glass card */
+.login-card {
+  width: 360px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+  animation: slideUp 1s ease;
+}
+
+.login-card h1 {
+  font-size: 28px;
+}
+
+.login-card h1 span {
+  color: #4facfe;
+}
+
+.login-card p {
+  font-size: 14px;
+  margin: 10px 0 15px;
+  opacity: 0.9;
+}
+
+.register {
+  color: #4facfe;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Inputs */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+form button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(79, 172, 254, 0.6);
+}
+
+/* Message */
+#message {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Blobs */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.6;
+  animation: float 8s infinite alternate;
+}
+
+.blob1 {
+  width: 300px;
+  height: 300px;
+  background: #4facfe;
+  top: -100px;
+  left: -100px;
+}
+
+.blob2 {
+  width: 250px;
+  height: 250px;
+  background: #00f2fe;
+  bottom: -100px;
+  right: -100px;
+  animation-delay: 2s;
+}
+
+.blob3 {
+  width: 200px;
+  height: 200px;
+  background: #6a11cb;
+  bottom: 60px;
+  left: 40px;
+  animation-delay: 4s;
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-40px);
+  }
+}
